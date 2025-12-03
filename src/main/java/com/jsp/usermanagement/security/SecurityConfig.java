@@ -31,7 +31,7 @@ public class SecurityConfig {
 				.requestMatchers("/auth/**").permitAll()
 				.requestMatchers("/admin/**").hasRole("ADMIN")
 				.requestMatchers("/manager/**").hasRole("MANAGER")
-				.requestMatchers("/users/me/**", "/users/me").authenticated()
+				.requestMatchers("/users/me", "/users/me/**").authenticated()
 				.anyRequest().authenticated()
 				
 				)

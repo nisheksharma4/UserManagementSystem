@@ -2,12 +2,14 @@ package com.jsp.usermanagement.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
+import lombok.NoArgsConstructor;
 
 @Data
 @AllArgsConstructor
+@NoArgsConstructor
 public class ResponseStructure<T> {
 	
 	private int statusCode;
-	private int message;
+	private String message;
 	private T t;
 }

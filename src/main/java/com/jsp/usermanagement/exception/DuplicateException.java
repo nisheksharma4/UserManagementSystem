@@ -1,5 +1,11 @@
 package com.jsp.usermanagement.exception;
 
-public class DuplicateException {
+import lombok.AllArgsConstructor;
+import lombok.Data;
 
+@Data
+@AllArgsConstructor
+public class DuplicateException extends RuntimeException {
+	
+	private String message;
 }

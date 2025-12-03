@@ -1,5 +1,9 @@
 package com.jsp.usermanagement.exception;
 
-public class UnauthorizedException {
+import lombok.Data;
 
+@Data
+public class UnauthorizedException extends RuntimeException{
+	
+	private String message;
 }

@@ -28,6 +28,10 @@ public class JwtUtil {
     }
 
     public String generateToken(String subjectEmail, Collection<String> roles) {
+    	
+    	Collection<String> normalizedRoles = roles.stream()
+    			.map(String::toUpperCase)
+    			.collect(Collectors.toSet());
         long now = System.currentTimeMillis();
         Map<String, Object> claims = new HashMap<>();
         claims.put("roles", roles);

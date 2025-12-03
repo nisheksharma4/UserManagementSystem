@@ -1,5 +1,11 @@
 package com.jsp.usermanagement.exception;
 
-public class NotFoundException {
+import lombok.AllArgsConstructor;
+import lombok.Data;
 
+@Data
+@AllArgsConstructor
+public class NotFoundException extends RuntimeException {
+	
+	private String message;
 }
